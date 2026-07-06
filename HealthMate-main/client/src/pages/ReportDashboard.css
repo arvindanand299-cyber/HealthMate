@@ -1,0 +1,424 @@
+/* Professional Hospital Style Report Dashboard */
+.report-dashboard-page {
+  padding: 50px 0 60px;
+  background: #f8fafc;
+  min-height: 100vh;
+}
+
+.reports-layout {
+  display: flex;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 2rem;
+  gap: 2rem;
+}
+
+.dashboard-container {
+  flex: 1;
+}
+
+/* Header */
+.dashboard-header {
+  margin-bottom: 2rem;
+}
+
+.dashboard-header h1 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #1a3c5e;
+  margin-bottom: 0.5rem;
+  letter-spacing: -0.3px;
+  font-family: 'Segoe UI', 'Roboto', 'Helvetica Neue', sans-serif;
+}
+
+.dashboard-header p {
+  color: #5a6c7e;
+  font-size: 0.9rem;
+  font-family: 'Segoe UI', 'Roboto', 'Helvetica Neue', sans-serif;
+}
+
+/* Stats Grid */
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.stat-card {
+  background: #ffffff;
+  border-radius: 8px;
+  padding: 1.5rem;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
+  transition: all 0.2s ease;
+  border: 1px solid #e0e8f0;
+}
+
+.stat-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(26, 107, 138, 0.08);
+  border-color: #1a6b8a;
+}
+
+.stat-info {
+  text-align: left;
+}
+
+
+.stat-label {
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: #5a6c7e;
+  margin-bottom: 0.5rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  font-family: 'Segoe UI', 'Roboto', 'Helvetica Neue', sans-serif;
+}
+
+.stat-number {
+  font-size: 2rem;
+  font-weight: 600;
+  color: #1a3c5e;
+  margin: 0;
+  line-height: 1.2;
+  font-family: 'Segoe UI', 'Roboto', 'Helvetica Neue', sans-serif;
+}
+
+/* Upload Section */
+.upload-section {
+  background: #ffffff;
+  border-radius: 8px;
+  border: 1px solid #e0e8f0;
+  margin-bottom: 2rem;
+  overflow: hidden;
+}
+
+.upload-content {
+  padding: 2rem;
+  text-align: center;
+}
+
+.upload-content h3 {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #1a3c5e;
+  margin-bottom: 0.5rem;
+  font-family: 'Segoe UI', 'Roboto', 'Helvetica Neue', sans-serif;
+}
+
+.upload-content p {
+  color: #5a6c7e;
+  font-size: 0.85rem;
+  margin-bottom: 1.5rem;
+  font-family: 'Segoe UI', 'Roboto', 'Helvetica Neue', sans-serif;
+}
+
+.upload-area {
+  margin-top: 0.5rem;
+}
+
+.upload-btn {
+  display: inline-block;
+  background: #1a6b8a;
+  color: #ffffff;
+  padding: 0.7rem 1.8rem;
+  border-radius: 4px;
+  font-size: 0.85rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  border: none;
+  font-family: 'Segoe UI', 'Roboto', 'Helvetica Neue', sans-serif;
+  letter-spacing: 0.5px;
+}
+
+.upload-btn:hover {
+  background: #0e5a77;
+  transform: translateY(-1px);
+  box-shadow: 0 2px 6px rgba(26, 107, 138, 0.2);
+}
+
+.upload-btn:active {
+  transform: translateY(0);
+}
+
+.upload-hint {
+  font-size: 0.7rem;
+  color: #8a9bb0;
+  margin-top: 1rem;
+  margin-bottom: 0;
+  font-family: 'Segoe UI', 'Roboto', 'Helvetica Neue', sans-serif;
+}
+
+.upload-progress {
+  color: #1a6b8a;
+  font-size: 0.8rem;
+  margin-top: 1rem;
+  font-weight: 500;
+  font-family: 'Segoe UI', 'Roboto', 'Helvetica Neue', sans-serif;
+  animation: pulse 1.5s ease-in-out infinite;
+}
+
+/* Recent Reports */
+.recent-reports {
+  background: #ffffff;
+  border-radius: 8px;
+  border: 1px solid #e0e8f0;
+  overflow: hidden;
+}
+
+.recent-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.25rem 1.5rem;
+  border-bottom: 1px solid #e0e8f0;
+}
+
+.recent-header h3 {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #1a3c5e;
+  margin: 0;
+  font-family: 'Segoe UI', 'Roboto', 'Helvetica Neue', sans-serif;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+}
+
+.report-count {
+  font-size: 0.75rem;
+  color: #6a7c8e;
+  background: #f0f4f8;
+  padding: 0.2rem 0.6rem;
+  border-radius: 4px;
+  font-family: 'Segoe UI', 'Roboto', 'Helvetica Neue', sans-serif;
+}
+
+.reports-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.report-item {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem 1.5rem;
+  border-bottom: 1px solid #e0e8f0;
+  transition: background 0.2s ease;
+}
+
+.report-item:hover {
+  background: #f8fafc;
+}
+
+.report-icon {
+  font-size: 1.2rem;
+  color: #5a6c7e;
+}
+
+.report-info {
+  flex: 1;
+}
+
+.report-title {
+  font-weight: 500;
+  color: #1a3c5e;
+  font-size: 0.9rem;
+  margin-bottom: 0.2rem;
+  font-family: 'Segoe UI', 'Roboto', 'Helvetica Neue', sans-serif;
+}
+
+.report-meta {
+  font-size: 0.7rem;
+  color: #8a9bb0;
+  font-family: 'Segoe UI', 'Roboto', 'Helvetica Neue', sans-serif;
+}
+
+.report-status {
+  font-size: 0.7rem;
+  font-weight: 500;
+  padding: 0.25rem 0.7rem;
+  background: #e8f5e9;
+  color: #2e7d32;
+  border-radius: 4px;
+  font-family: 'Segoe UI', 'Roboto', 'Helvetica Neue', sans-serif;
+}
+
+/* Download Button */
+.download-btn {
+  background: transparent;
+  color: #1a6b8a;
+  border: 1px solid #1a6b8a;
+  padding: 0.25rem 0.8rem;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.7rem;
+  transition: all 0.2s ease;
+  margin-left: 10px;
+  font-family: 'Segoe UI', 'Roboto', 'Helvetica Neue', sans-serif;
+}
+
+.download-btn:hover {
+  background: #1a6b8a;
+  color: #ffffff;
+  transform: translateY(-1px);
+}
+
+/* Empty State */
+.empty-state {
+  text-align: center;
+  padding: 3rem 1.5rem;
+}
+
+.empty-state p {
+  color: #8a9bb0;
+  margin-bottom: 0.5rem;
+  font-family: 'Segoe UI', 'Roboto', 'Helvetica Neue', sans-serif;
+}
+
+.empty-state .empty-hint {
+  font-size: 0.8rem;
+  color: #a0b0c0;
+}
+
+/* Messages */
+.success-message {
+  background: #e8f5e9;
+  color: #2e7d32;
+  padding: 0.75rem 1rem;
+  border-radius: 4px;
+  margin-bottom: 1.5rem;
+  font-size: 0.85rem;
+  border-left: 3px solid #2e7d32;
+  text-align: center;
+  font-family: 'Segoe UI', 'Roboto', 'Helvetica Neue', sans-serif;
+  animation: slideIn 0.3s ease;
+}
+
+.error-message {
+  background: #ffebee;
+  color: #c0392b;
+  padding: 0.75rem 1rem;
+  border-radius: 4px;
+  margin-bottom: 1.5rem;
+  font-size: 0.85rem;
+  border-left: 3px solid #c0392b;
+  text-align: center;
+  font-family: 'Segoe UI', 'Roboto', 'Helvetica Neue', sans-serif;
+  animation: slideIn 0.3s ease;
+}
+
+/* Loading Spinner */
+.loading-spinner {
+  text-align: center;
+  padding: 3rem;
+  color: #8a9bb0;
+  font-size: 1rem;
+  font-family: 'Segoe UI', 'Roboto', 'Helvetica Neue', sans-serif;
+}
+
+/* Animations */
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateY(-5px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.6;
+  }
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .reports-layout {
+    flex-direction: column;
+  }
+  
+  .stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .report-dashboard-page {
+    padding: 80px 0 40px;
+  }
+  
+  .reports-layout {
+    padding: 0 1rem;
+  }
+  
+  .stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+  }
+  
+  .stat-card {
+    padding: 1rem;
+  }
+  
+  .stat-number {
+    font-size: 1.5rem;
+  }
+  
+  .stat-label {
+    font-size: 0.7rem;
+  }
+  
+  .upload-content {
+    padding: 1.5rem;
+  }
+  
+  .recent-header {
+    padding: 1rem 1.2rem;
+  }
+  
+  .report-item {
+    padding: 0.8rem 1.2rem;
+    flex-wrap: wrap;
+  }
+  
+  .download-btn {
+    margin-left: auto;
+  }
+}
+
+@media (max-width: 480px) {
+  .stats-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .dashboard-header h1 {
+    font-size: 1.3rem;
+  }
+  
+  .stat-card {
+    text-align: center;
+  }
+  
+  .stat-info {
+    text-align: center;
+  }
+  
+  .report-item {
+    flex-direction: column;
+    text-align: center;
+    gap: 0.5rem;
+  }
+  
+  .download-btn {
+    margin-left: 0;
+  }
+}

@@ -1,0 +1,218 @@
+/* Professional Hospital Style Specialty Section */
+.specialty-section {
+  padding: 80px 0;
+  background: #f8fafc;
+}
+
+.specialty-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+.specialty-header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.specialty-header h2 {
+  font-size: 2.5rem;
+  color: #1a3c5e;
+  margin-bottom: 1rem;
+  font-weight: 700;
+  font-family: 'Segoe UI', 'Roboto', 'Helvetica Neue', sans-serif;
+}
+
+.specialty-header p {
+  font-size: 1.1rem;
+  color: #5a6c7e;
+  max-width: 600px;
+  margin: 0 auto;
+  line-height: 1.6;
+  font-family: 'Segoe UI', 'Roboto', 'Helvetica Neue', sans-serif;
+}
+
+/* Centered horizontal layout - no scroll */
+.specialties-grid {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1.5rem;
+  flex-wrap: nowrap;
+  padding: 0.5rem 0;
+  width: 100%;
+}
+
+.specialty-card {
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  padding: 1rem;
+  flex: 1;
+  min-width: 0;
+  max-width: 180px;
+}
+
+.specialty-card:hover {
+  transform: translateY(-4px);
+}
+
+.specialty-card:hover .specialty-circle {
+  transform: scale(1.02);
+  box-shadow: 0 4px 12px rgba(26, 107, 138, 0.15);
+}
+
+.specialty-circle {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 1rem;
+  transition: all 0.2s ease;
+  border: 2px solid;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
+  overflow: hidden;
+  background: white;
+}
+
+.specialty-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.2s ease;
+  display: block;
+}
+
+.specialty-card:hover .specialty-image {
+  transform: scale(1.05);
+}
+
+.specialty-name {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #2c5a7a;
+  margin-top: 0.5rem;
+  transition: color 0.2s ease;
+  white-space: normal;
+  word-wrap: break-word;
+  font-family: 'Segoe UI', 'Roboto', 'Helvetica Neue', sans-serif;
+}
+
+.specialty-card:hover .specialty-name {
+  color: #1a6b8a;
+}
+
+/* Responsive scaling - no scroll */
+@media (max-width: 1100px) {
+  .specialties-grid {
+    gap: 1.2rem;
+  }
+  
+  .specialty-card {
+    max-width: 160px;
+  }
+  
+  .specialty-circle {
+    width: 100px;
+    height: 100px;
+    border-width: 2px;
+  }
+  
+  .specialty-name {
+    font-size: 0.85rem;
+  }
+}
+
+@media (max-width: 900px) {
+  .specialties-grid {
+    gap: 1rem;
+  }
+  
+  .specialty-card {
+    max-width: 140px;
+  }
+  
+  .specialty-circle {
+    width: 85px;
+    height: 85px;
+  }
+  
+  .specialty-name {
+    font-size: 0.8rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .specialty-section {
+    padding: 60px 0;
+  }
+  
+  .specialty-header h2 {
+    font-size: 2rem;
+  }
+  
+  .specialty-header p {
+    font-size: 1rem;
+    padding: 0 1rem;
+  }
+  
+  .specialties-grid {
+    gap: 0.8rem;
+  }
+  
+  .specialty-card {
+    max-width: 120px;
+    padding: 0.5rem;
+  }
+  
+  .specialty-circle {
+    width: 70px;
+    height: 70px;
+  }
+  
+  .specialty-name {
+    font-size: 0.7rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .specialties-grid {
+    gap: 0.6rem;
+  }
+  
+  .specialty-card {
+    max-width: 100px;
+    padding: 0.4rem;
+  }
+  
+  .specialty-circle {
+    width: 60px;
+    height: 60px;
+  }
+  
+  .specialty-name {
+    font-size: 0.65rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .specialties-grid {
+    gap: 0.4rem;
+  }
+  
+  .specialty-card {
+    max-width: 85px;
+    padding: 0.3rem;
+  }
+  
+  .specialty-circle {
+    width: 50px;
+    height: 50px;
+  }
+  
+  .specialty-name {
+    font-size: 0.6rem;
+  }
+}
